@@ -1,0 +1,76 @@
+[
+  {
+    "id": "rose",
+    "name": "Garden rose",
+    "botanicalName": "Rosa",
+    "source": "Rose Color Collection.blend",
+    "reduction": 0.085,
+    "variants": [
+      { "id": "soft-pink", "name": "Soft pink", "color": "#e58ba3", "asset": "rose", "root": "Soft Pink Rose - Move", "stem": "Soft Pink | Main Stem" },
+      { "id": "red", "name": "Red", "color": "#b63549", "root": "Red Rose - Move", "stem": "Main Stem" },
+      { "id": "hot-pink", "name": "Hot pink", "color": "#dc4e8b", "root": "Hot Pink Rose - Move", "stem": "Hot Pink | Main Stem" },
+      { "id": "white", "name": "White", "color": "#f1ece5", "root": "Pure White Rose - Move", "stem": "Pure White | Main Stem" },
+      { "id": "yellow", "name": "Bright yellow", "color": "#ecc04e", "root": "Bright Yellow Rose - Move", "stem": "Bright Yellow | Main Stem" },
+      { "id": "orange", "name": "Vibrant orange", "color": "#ed8946", "root": "Vibrant Orange Rose - Move", "stem": "Vibrant Orange | Main Stem" },
+      { "id": "peach", "name": "Peach", "color": "#eda786", "root": "Peach Rose - Move", "stem": "Peach | Main Stem" }
+    ]
+  },
+  {
+    "id": "gerbera",
+    "name": "Gerbera",
+    "botanicalName": "Gerbera jamesonii",
+    "source": "Gerbera Color Collection.blend",
+    "reduction": 0.10,
+    "variants": [
+      { "id": "pink", "name": "Pink", "color": "#e476a1", "asset": "gerbera", "root": "Pink Gerbera | Move entire flower", "stem": "Leafless cut stem" },
+      { "id": "yellow", "name": "Yellow", "color": "#eec758", "root": "Yellow Gerbera | Move entire flower", "stem": "Leafless cut stem.001" },
+      { "id": "orange", "name": "Orange", "color": "#e99048", "root": "Orange Gerbera | Move entire flower", "stem": "Leafless cut stem.002" },
+      { "id": "red", "name": "Red", "color": "#c84e4b", "root": "Red Gerbera | Move entire flower", "stem": "Leafless cut stem.003" },
+      { "id": "white", "name": "White", "color": "#f4efe7", "root": "Pure White Gerbera | Move entire flower", "stem": "Leafless cut stem.004" }
+    ]
+  },
+  {
+    "id": "lily",
+    "name": "Stargazer lily",
+    "botanicalName": "Lilium",
+    "source": "Stargazer Lily.blend",
+    "reduction": 0.16,
+    "variants": [
+      { "id": "stargazer", "name": "Stargazer pink", "color": "#df86aa", "asset": "lily", "root": "Stargazer lily | move entire stem", "stem": "Main stem" }
+    ]
+  },
+  {
+    "id": "carnation",
+    "name": "Carnation",
+    "botanicalName": "Dianthus caryophyllus",
+    "source": "Carnation Color Collection.blend",
+    "reduction": 0.10,
+    "variants": [
+      { "id": "blush", "name": "Blush", "color": "#eba7ac", "asset": "carnation", "root": "Blush | Move entire flower", "stem": "Jointed stem.001" },
+      { "id": "light-pink", "name": "Light pink", "color": "#e88eae", "root": "Light Pink | Move entire flower", "stem": "Jointed stem" },
+      { "id": "fuchsia", "name": "Fuchsia", "color": "#d03f84", "root": "Hot Pink / Fuchsia | Move entire flower", "stem": "Jointed stem.002" },
+      { "id": "red", "name": "Red", "color": "#c34750", "root": "Red | Move entire flower", "stem": "Jointed stem.003" },
+      { "id": "dark-red", "name": "Dark red", "color": "#8c3047", "root": "Dark Red | Move entire flower", "stem": "Jointed stem.004" },
+      { "id": "white", "name": "White", "color": "#f3efe9", "root": "Pure White | Move entire flower", "stem": "Jointed stem.005" },
+      { "id": "cream", "name": "Cream", "color": "#eddbb0", "root": "Cream | Move entire flower", "stem": "Jointed stem.006" },
+      { "id": "yellow", "name": "Yellow", "color": "#f0c565", "root": "Yellow | Move entire flower", "stem": "Jointed stem.007" },
+      { "id": "orange", "name": "Orange", "color": "#e78c53", "root": "Orange | Move entire flower", "stem": "Jointed stem.008" },
+      { "id": "peach", "name": "Peach", "color": "#edab8b", "root": "Peach | Move entire flower", "stem": "Jointed stem.009" },
+      { "id": "purple", "name": "Purple", "color": "#9066ad", "root": "Purple | Move entire flower", "stem": "Jointed stem.010" },
+      { "id": "lavender", "name": "Lavender", "color": "#b49bd1", "root": "Lavender | Move entire flower", "stem": "Jointed stem.011" },
+      { "id": "lime", "name": "Lime", "color": "#c2d16a", "root": "Lime | Move entire flower", "stem": "Jointed stem.012" },
+      { "id": "green-trick", "name": "Green Trick", "color": "#86a957", "root": "Green Trick | Move entire flower", "stem": "Jointed stem.013" }
+    ]
+  },
+  {
+    "id": "statice",
+    "name": "Statice",
+    "botanicalName": "Limonium sinuatum",
+    "source": "Statice Color Collection - Matched.blend",
+    "reduction": 0.11,
+    "variants": [
+      { "id": "violet", "name": "Violet", "color": "#8874b5", "asset": "statice", "root": "Deep Purple / Violet | Move entire spray", "stem": "Center stem" },
+      { "id": "white", "name": "White", "color": "#eae8d7", "root": "White | Move entire spray", "stem": "Center stem.001" }
+    ]
+  }
+]
